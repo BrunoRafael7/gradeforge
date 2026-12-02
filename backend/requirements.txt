@@ -1,0 +1,20 @@
+Django==5.2.*
+django-cors-headers==4.7.*
+gunicorn==23.*
+pymongo==4.13.*
+PyJWT==2.10.*
+numpy>=1.26,<3
+pandas>=2.2
+scikit-learn>=1.5
+joblib>=1.4
+Pillow>=10.4
+requests>=2.32
+python-docx>=1.1
+pypdf>=5.0
+reportlab>=4.2
+# face_recognition_models usa pkg_resources (vem do setuptools; removido nas versões >= 81)
+setuptools>=70,<81
+# Reconhecimento facial: dlib pré-compilado (dlib-bin) + face_recognition sem deps
+dlib-bin>=19.24
+face_recognition_models>=0.3.0
+Click>=6.0

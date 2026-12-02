@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "EduVision",
+    "slug": "eduvision",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "primaryColor": "#3356f5",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": { "NSCameraUsageDescription": "A câmera é usada para o login por reconhecimento facial e para a chamada automática." }
+    },
+    "android": {
+      "permissions": ["android.permission.CAMERA"],
+      "adaptiveIcon": { "backgroundColor": "#3356f5" }
+    },
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "A câmera é usada para o login por reconhecimento facial e para a chamada automática." }],
+      "expo-secure-store"
+    ],
+    "extra": {
+      "apiUrl": "http://192.168.0.10:8080"
+    }
+  }
+}
